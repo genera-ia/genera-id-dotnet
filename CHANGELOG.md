@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/); versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.7.0] — 2026-12-11
+
+### Alterado
+
+- O pacote passa a ter como alvo `net10.0` (antes `net8.0`). O suporte da Microsoft ao .NET 8 terminou em 10/11/2026; quem ainda está no .NET 8 segue na 0.6.0 até migrar. Nenhuma mudança de API.
+
 ## [0.6.0] — 2026-10-05
 
 ### Adicionado
